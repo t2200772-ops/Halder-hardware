@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designer Hardware Catalog | Halder Hardware & Sanitary</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sticky Header -->
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-faucet-drip logo-icon"></i>
+                HALDER <span>HARDWARE</span>
+            </a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="index.html#services" class="nav-link">Services</a></li>
+                    <li><a href="products.html" class="nav-link active">Products</a></li>
+                    <li><a href="index.html#showroom" class="nav-link">Showroom</a></li>
+                    <li><a href="index.html#about" class="nav-link">About Owner</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn" id="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+                    <i class="fa-solid fa-sun" id="theme-icon-light" style="display: none;"></i>
+                    <i class="fa-solid fa-moon" id="theme-icon-dark"></i>
+                </button>
+                <div class="cart-badge-container">
+                    <button class="icon-btn" id="cart-toggle" aria-label="View Inquiry Cart" title="View Inquiry List">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                    </button>
+                    <span class="cart-badge cart-count">0</span>
+                </div>
+                <button class="btn btn-primary" id="app-toggle" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                    <i class="fa-solid fa-mobile-screen-button"></i> Download App
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Catalog Main -->
+    <main class="container section-padding" style="margin-top: 80px;">
+        <a href="products.html" style="color: var(--accent-gold); font-weight: 500; display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem;">
+            <i class="fa-solid fa-arrow-left"></i> Back to Product Portal
+        </a>
+        
+        <div class="section-title-wrapper" style="text-align: left; margin-bottom: 3rem;">
+            <span class="section-tag">Architectural Hardware</span>
+            <h1 class="section-title">Designer Hardware Collection</h1>
+            <p style="color: var(--text-secondary); margin-top: 0.5rem; max-width: 700px;">Explore premium biometric smart locks, solid forged brass mortise handles, and heavy-duty structural entry hardware built with durability and high-security standards.</p>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid">
+            
+            <!-- Product 1: Biometric Smart Door Lock -->
+            <div class="product-card">
+                <div class="product-visual">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="38" y="20" width="24" height="60" rx="6" fill="#1b1b1b" stroke="var(--accent-gold)" stroke-width="2.5"/>
+                        <circle cx="50" cy="35" r="7" fill="none" stroke="var(--accent-gold)" stroke-width="1.5"/>
+                        <circle cx="50" cy="35" r="3" fill="var(--accent-gold)"/>
+                        <rect x="44" y="52" width="25" height="6" rx="2" fill="var(--text-primary)" stroke="var(--accent-gold)" stroke-width="1.5"/>
+                    </svg>
+                    <span class="product-badge">Smart Tech</span>
+                </div>
+                <div class="product-body">
+                    <h3 class="product-name">Biometric Smart Door Lock</h3>
+                    <div class="product-price">₹14,900</div>
+                    <ul class="product-specs">
+                        <li><span>Material:</span> <strong>Aero-grade Aluminum & Tempered Glass</strong></li>
+                        <li><span>Modes:</span> <strong>Fingerprint, PIN, Card, Manual Key, App</strong></li>
+                        <li><span>Lock Body:</span> <strong>Concealed triple SS-304 deadbolt</strong></li>
+                        <li><span>Warranty:</span> <strong>3 Years Comprehensive</strong></li>
+                        <li><span>Features:</span> <strong>Fake PIN entry, USB emergency power</strong></li>
+                    </ul>
+                    <div class="product-action">
+                        <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('smart-lock', 'Biometric Smart Door Lock', '₹14,900')">
+                            Add to Inquiry List <i class="fa-solid fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2: Forged Brass Mortise Handle -->
+            <div class="product-card">
+                <div class="product-visual">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="40" y="22" width="20" height="56" rx="3" fill="none" stroke="var(--accent-gold)" stroke-width="2"/>
+                        <circle cx="50" cy="34" r="3" fill="var(--accent-gold)"/>
+                        <rect x="46" y="46" width="30" height="6" rx="2.5" fill="var(--text-primary)" stroke="var(--accent-gold)" stroke-width="1.5"/>
+                    </svg>
+                    <span class="product-badge">Crafted Classic</span>
+                </div>
+                <div class="product-body">
+                    <h3 class="product-name">Forged Brass Mortise Handle</h3>
+                    <div class="product-price">₹3,850</div>
+                    <ul class="product-specs">
+                        <li><span>Material:</span> <strong>Forged Solid Brass</strong></li>
+                        <li><span>Finish:</span> <strong>Satin Champagne Gold</strong></li>
+                        <li><span>Cycle Test:</span> <strong>200,000 rotations certified</strong></li>
+                        <li><span>Warranty:</span> <strong>5 Years Finish & Mechanism</strong></li>
+                        <li><span>Features:</span> <strong>Double-stage security key locks, Anti-corrosion</strong></li>
+                    </ul>
+                    <div class="product-action">
+                        <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('mortise-handle', 'Forged Brass Mortise Handle', '₹3,850')">
+                            Add to Inquiry List <i class="fa-solid fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3: Heavy Duty Door Closer -->
+            <div class="product-card">
+                <div class="product-visual">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="25" y="45" width="50" height="20" rx="3" fill="none" stroke="var(--accent-gold)" stroke-width="2"/>
+                        <path d="M50,45 L50,25 L75,18" stroke="var(--text-primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="product-badge">Concealed</span>
+                </div>
+                <div class="product-body">
+                    <h3 class="product-name">Heavy Duty Door Closer</h3>
+                    <div class="product-price">₹2,400</div>
+                    <ul class="product-specs">
+                        <li><span>Material:</span> <strong>Cast Iron Body with Steel Arm</strong></li>
+                        <li><span>Door Weight:</span> <strong>Up to 80 kg</strong></li>
+                        <li><span>Valves:</span> <strong>Dual valves (Closing & Latching speed)</strong></li>
+                        <li><span>Warranty:</span> <strong>5 Years Replacement</strong></li>
+                        <li><span>Features:</span> <strong>Hold-open function, Overpressure relief</strong></li>
+                    </ul>
+                    <div class="product-action">
+                        <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('door-closer', 'Heavy Duty Door Closer', '₹2,400')">
+                            Add to Inquiry List <i class="fa-solid fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+            <div>
+                <a href="index.html" class="logo" style="margin-bottom: 0.5rem;">
+                    <i class="fa-solid fa-faucet-drip logo-icon"></i>
+                    HALDER <span>HARDWARE</span>
+                </a>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Helencha, Bagdah. Premium hardware supply networks.</p>
+            </div>
+            <div>
+                <ul style="list-style: none; display: flex; gap: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Drawers -->
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer" id="cart-drawer">
+        <div class="drawer-header">
+            <h3 style="font-family: var(--font-heading); display: flex; align-items: center; gap: 0.5rem;">
+                <i class="fa-solid fa-clipboard-list" style="color: var(--accent-gold);"></i> Inquiry Cart
+            </h3>
+            <i class="fa-solid fa-xmark drawer-close" id="close-cart"></i>
+        </div>
+        <div id="cart-empty-state" style="text-align: center; padding: 4rem 1rem; color: var(--text-muted);">
+            <i class="fa-solid fa-box-open" style="font-size: 3rem; margin-bottom: 1rem; color: var(--border-color);"></i>
+            <p>Your inquiry list is empty.</p>
+        </div>
+        <ul class="cart-items" id="cart-items-list"></ul>
+        <button class="btn btn-primary" id="checkout-btn" style="width: 100%; margin-top: 2rem;">
+            Submit Inquiry to WhatsApp <i class="fa-brands fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- App Drawer -->
+    <div class="drawer" id="app-drawer">
+        <div class="drawer-header">
+            <h3 style="font-family: var(--font-heading); display: flex; align-items: center; gap: 0.5rem;">
+                <i class="fa-solid fa-mobile-screen-button" style="color: var(--accent-gold);"></i> Halder App
+            </h3>
+            <i class="fa-solid fa-xmark drawer-close" id="close-app"></i>
+        </div>
+        <div class="app-modal" style="padding: 2rem 0;">
+            <i class="fa-solid fa-laptop-code" style="font-size: 4rem; color: var(--accent-gold); margin-bottom: 1.5rem;"></i>
+            <h4 style="margin-bottom: 1rem;">Coming Soon!</h4>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 2rem;">We are currently developing a customized native application for both Android and iOS devices.</p>
+            <div style="background: #111b21; border: 1px solid var(--border-color); border-radius: 12px; padding: 1.5rem; text-align: center; cursor: pointer;" onclick="alert('App registration is not yet active. Coming in Q3 2026!')">
+                <i class="fa-brands fa-google-play" style="font-size: 2.5rem; color: #3bccff; margin-bottom: 0.5rem;"></i>
+                <p style="font-weight: 600; color: #fff;">Get it on Google Play</p>
+            </div>
+            <div style="background: #111b21; border: 1px solid var(--border-color); border-radius: 12px; padding: 1.5rem; text-align: center; margin-top: 1.5rem; cursor: pointer;" onclick="alert('App registration is not yet active. Coming in Q3 2026!')">
+                <i class="fa-brands fa-apple" style="font-size: 2.5rem; color: #fff; margin-bottom: 0.5rem;"></i>
+                <p style="font-weight: 600; color: #fff;">Download on the App Store</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toast-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>

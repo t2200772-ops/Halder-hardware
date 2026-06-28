@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pipes & Fittings Catalog | Halder Hardware & Sanitary</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sticky Header -->
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-faucet-drip logo-icon"></i>
+                HALDER <span>HARDWARE</span>
+            </a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="index.html#services" class="nav-link">Services</a></li>
+                    <li><a href="products.html" class="nav-link active">Products</a></li>
+                    <li><a href="index.html#showroom" class="nav-link">Showroom</a></li>
+                    <li><a href="index.html#about" class="nav-link">About Owner</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn" id="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+                    <i class="fa-solid fa-sun" id="theme-icon-light" style="display: none;"></i>
+                    <i class="fa-solid fa-moon" id="theme-icon-dark"></i>
+                </button>
+                <div class="cart-badge-container">
+                    <button class="icon-btn" id="cart-toggle" aria-label="View Inquiry Cart" title="View Inquiry List">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                    </button>
+                    <span class="cart-badge cart-count">0</span>
+                </div>
+                <button class="btn btn-primary" id="app-toggle" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                    <i class="fa-solid fa-mobile-screen-button"></i> Download App
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Catalog Main -->
+    <main class="container section-padding" style="margin-top: 80px;">
+        <a href="products.html" style="color: var(--accent-gold); font-weight: 500; display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem;">
+            <i class="fa-solid fa-arrow-left"></i> Back to Product Portal
+        </a>
+        
+        <div class="section-title-wrapper" style="text-align: left; margin-bottom: 3rem;">
+            <span class="section-tag">Industrial Grades</span>
+            <h1 class="section-title">Pipes & Fittings Collection</h1>
+            <p style="color: var(--text-secondary); margin-top: 0.5rem; max-width: 700px;">Secure your home with heavy-duty SDR-11 CPVC hot & cold water pipes, anti-leakage brass core check valves, and high-pressure unions engineered for zero-leak plumbing systems.</p>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid">
+            
+            <!-- Product 1: SDR-11 CPVC Pipe -->
+            <div class="product-card">
+                <div class="product-visual">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="15" y="44" width="70" height="12" rx="2" fill="none" stroke="var(--accent-gold)" stroke-width="2.5"/>
+                        <line x1="15" y1="50" x2="85" y2="50" stroke="var(--text-primary)" stroke-width="1.5" stroke-dasharray="4,4"/>
+                    </svg>
+                    <span class="product-badge">50 Yr Life</span>
+                </div>
+                <div class="product-body">
+                    <h3 class="product-name">SDR-11 CPVC Pipe</h3>
+                    <div class="product-price">₹380 / meter</div>
+                    <ul class="product-specs">
+                        <li><span>Material:</span> <strong>Chlorinated Polyvinyl Chloride</strong></li>
+                        <li><span>Pressure rating:</span> <strong>28.1 kg/cm² at 23°C</strong></li>
+                        <li><span>Standard:</span> <strong>ASTM D2846 Certified</strong></li>
+                        <li><span>Sizing:</span> <strong>1/2" to 2" outer diameter</strong></li>
+                        <li><span>Features:</span> <strong>UV Resistant, Lead-free, Hot & Cold use</strong></li>
+                    </ul>
+                    <div class="product-action">
+                        <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('cpvc-pipe', 'SDR-11 CPVC Pipe', '₹380 / meter')">
+                            Add to Inquiry List <i class="fa-solid fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2: Brass Core Check Valve -->
+            <div class="product-card">
+                <div class="product-visual">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="18" fill="none" stroke="var(--accent-gold)" stroke-width="2.5"/>
+                        <rect x="35" y="44" width="30" height="12" rx="1" fill="none" stroke="var(--text-primary)" stroke-width="2"/>
+                        <line x1="50" y1="20" x2="50" y2="80" stroke="var(--accent-gold)" stroke-width="2"/>
+                    </svg>
+                    <span class="product-badge">Rustproof</span>
+                </div>
+                <div class="product-body">
+                    <h3 class="product-name">Brass Core Check Valve</h3>
+                    <div class="product-price">₹820</div>
+                    <ul class="product-specs">
+                        <li><span>Body Material:</span> <strong>Forged High-Grade Brass</strong></li>
+                        <li><span>Seals:</span> <strong>Teflon PTFE seats</strong></li>
+                        <li><span>Max Pressure:</span> <strong>400 PSI WOG</strong></li>
+                        <li><span>Warranty:</span> <strong>10 Years Replacement</strong></li>
+                        <li><span>Connection:</span> <strong>Threaded female NPT joint</strong></li>
+                    </ul>
+                    <div class="product-action">
+                        <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('check-valve', 'Brass Core Check Valve', '₹820')">
+                            Add to Inquiry List <i class="fa-solid fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3: CPVC Union Joint -->
+            <div class="product-card">
+                <div class="product-visual">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="30" y="38" width="40" height="24" rx="2" fill="none" stroke="var(--accent-gold)" stroke-width="2"/>
+                        <rect x="42" y="32" width="16" height="36" fill="none" stroke="var(--text-primary)" stroke-width="1.5"/>
+                    </svg>
+                    <span class="product-badge">Essential Fitting</span>
+                </div>
+                <div class="product-body">
+                    <h3 class="product-name">CPVC Union Joint</h3>
+                    <div class="product-price">₹180</div>
+                    <ul class="product-specs">
+                        <li><span>Material:</span> <strong>SDR-11 CPVC with heavy inserts</strong></li>
+                        <li><span>Connection:</span> <strong>Glue solvent socket joint</strong></li>
+                        <li><span>Gasket:</span> <strong>Leakproof EPDM ring seal</strong></li>
+                        <li><span>Warranty:</span> <strong>15 Years</strong></li>
+                        <li><span>Features:</span> <strong>Easy disconnect design for maintenance</strong></li>
+                    </ul>
+                    <div class="product-action">
+                        <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('union-joint', 'CPVC Union Joint', '₹180')">
+                            Add to Inquiry List <i class="fa-solid fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+            <div>
+                <a href="index.html" class="logo" style="margin-bottom: 0.5rem;">
+                    <i class="fa-solid fa-faucet-drip logo-icon"></i>
+                    HALDER <span>HARDWARE</span>
+                </a>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Helencha, Bagdah. Premium hardware supply networks.</p>
+            </div>
+            <div>
+                <ul style="list-style: none; display: flex; gap: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Drawers -->
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer" id="cart-drawer">
+        <div class="drawer-header">
+            <h3 style="font-family: var(--font-heading); display: flex; align-items: center; gap: 0.5rem;">
+                <i class="fa-solid fa-clipboard-list" style="color: var(--accent-gold);"></i> Inquiry Cart
+            </h3>
+            <i class="fa-solid fa-xmark drawer-close" id="close-cart"></i>
+        </div>
+        <div id="cart-empty-state" style="text-align: center; padding: 4rem 1rem; color: var(--text-muted);">
+            <i class="fa-solid fa-box-open" style="font-size: 3rem; margin-bottom: 1rem; color: var(--border-color);"></i>
+            <p>Your inquiry list is empty.</p>
+        </div>
+        <ul class="cart-items" id="cart-items-list"></ul>
+        <button class="btn btn-primary" id="checkout-btn" style="width: 100%; margin-top: 2rem;">
+            Submit Inquiry to WhatsApp <i class="fa-brands fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- App Drawer -->
+    <div class="drawer" id="app-drawer">
+        <div class="drawer-header">
+            <h3 style="font-family: var(--font-heading); display: flex; align-items: center; gap: 0.5rem;">
+                <i class="fa-solid fa-mobile-screen-button" style="color: var(--accent-gold);"></i> Halder App
+            </h3>
+            <i class="fa-solid fa-xmark drawer-close" id="close-app"></i>
+        </div>
+        <div class="app-modal" style="padding: 2rem 0;">
+            <i class="fa-solid fa-laptop-code" style="font-size: 4rem; color: var(--accent-gold); margin-bottom: 1.5rem;"></i>
+            <h4 style="margin-bottom: 1rem;">Coming Soon!</h4>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 2rem;">We are currently developing a customized native application for both Android and iOS devices.</p>
+            <div style="background: #111b21; border: 1px solid var(--border-color); border-radius: 12px; padding: 1.5rem; text-align: center; cursor: pointer;" onclick="alert('App registration is not yet active. Coming in Q3 2026!')">
+                <i class="fa-brands fa-google-play" style="font-size: 2.5rem; color: #3bccff; margin-bottom: 0.5rem;"></i>
+                <p style="font-weight: 600; color: #fff;">Get it on Google Play</p>
+            </div>
+            <div style="background: #111b21; border: 1px solid var(--border-color); border-radius: 12px; padding: 1.5rem; text-align: center; margin-top: 1.5rem; cursor: pointer;" onclick="alert('App registration is not yet active. Coming in Q3 2026!')">
+                <i class="fa-brands fa-apple" style="font-size: 2.5rem; color: #fff; margin-bottom: 0.5rem;"></i>
+                <p style="font-weight: 600; color: #fff;">Download on the App Store</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toast-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
